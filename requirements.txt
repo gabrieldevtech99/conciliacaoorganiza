@@ -1,0 +1,6 @@
+ofxparse
+pdfplumber
+openpyxl
+click
+colorama
+flask
